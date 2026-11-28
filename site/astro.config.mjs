@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 // Trailing slash matches the WordPress permalink format (/2024/02/14/slug/).
 // Required for URL preservation — see Task 2 brief.
 export default defineConfig({
-  site: 'https://burgoblog-static.vercel.app',
+  site: 'https://www.burgoblog.com',
   output: 'static',
   trailingSlash: 'always',
   build: {
