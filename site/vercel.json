@@ -1,6 +1,13 @@
 {
   "trailingSlash": true,
   "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "burgoblog-static.vercel.app" }],
+      "destination": "https://www.burgoblog.com/:path*",
+      "permanent": true
+    },
+
     { "source": "/feed", "destination": "/rss.xml", "permanent": true },
     { "source": "/feed/", "destination": "/rss.xml", "permanent": true },
     { "source": "/comments/feed", "destination": "/rss.xml", "permanent": true },
