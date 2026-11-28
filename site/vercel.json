@@ -2,9 +2,9 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "burgoblog-static.vercel.app" }],
-      "destination": "https://www.burgoblog.com/:path*",
+      "destination": "https://www.burgoblog.com/$1",
       "permanent": true
     },
 
